@@ -13,8 +13,8 @@ layout: post
     <strong>Action Items</strong><br>
     - Research existing design clubs and identify potential areas of focus<br>
     - Identify a meaningful problem or opportunity that the club could address through a design project.<br>
-    - Recruit interested students and establish club structure.<br>
-    - find potential faculty advisors or mentors<br>
+    - Recruit 20 interested students and establish club structure.<br>
+    - Find 2 - 3 potential faculty advisors or mentors<br>
     - Register the club officially with Lassonde School of Engineering<br>
     - Plan and design a prototype<br>
   </div>
