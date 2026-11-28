@@ -18,7 +18,6 @@ layout: post
     - Find 2 - 3 potential faculty advisors or mentors<br>
     - Register the club officially with Lassonde School of Engineering<br>
     - Plan and design a prototype
-  </div>
   <div style="flex: 1; text-align: right;">
     <strong>Timeline</strong><br>
     October 2026<br>
