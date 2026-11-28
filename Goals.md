@@ -39,14 +39,14 @@ I currently specialize in PCB design, by learning about embedded programming, I 
   <div style="flex: 2; text-align: left;">
     <strong>Action Items</strong><br>
     - Learn embedded C fundamentals, including pointers, memory management, and bitwise operations<br>
-    - Practice debugging embedded systems using tools such as an oscilloscope, logic analyzer, and debugger
+    - Practice debugging embedded systems using tools such as an oscilloscope, logic analyzer, and debugger<br>
     - Create a project that requires programming an STM32 micro controller<br>
     - Leverage knowledge in at least 1 design team project
   </div>
   <div style="flex: 1; text-align: right;">
-    <strong>Timeline</strong><br><br>
+    <strong>Timeline</strong><br>
     January 2027<br><br>
-    January 2027<br>
+    January 2027<br><br>
     January 2027 - March 2027 <br>
     January 2027 - March 2027
   </div>
