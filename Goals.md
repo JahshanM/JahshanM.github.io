@@ -8,7 +8,7 @@ layout: post
 
 ## Initiative taking and entrepreneurial skills
 <strong>Goal</strong>: Start up a design club
-<div style="display: flex; gap: 20px; align-items: flex-start; max-width: 900px; margin: 0 auto;">
+<div style="display: flex; gap: 20px; align-items: flex-start; max-width: 1200px; margin: 0 auto;">
   <div style="flex: 1; text-align: left;">
     <strong>Action Items</strong><br>
     - Research existing design clubs and identify potential areas of focus<br>
