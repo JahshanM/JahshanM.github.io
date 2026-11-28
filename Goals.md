@@ -29,7 +29,6 @@ layout: post
     January 2027 - May 2027
   </div>
 </div>
-<br>
 
 ## Agility and Adaptability Skills
 <strong>Goal</strong>: Expand knowledge in Embedded Systems
