@@ -22,7 +22,7 @@ layout: post
     - Plan and design a prototype<br>
   </div>
   <div style="flex: 1; text-align: right;">
-    <strong>Time Line</strong><br>
+    <strong>Timeline</strong><br>
     October 2026<br>
     November 2026<br>
     December 2026<br>
