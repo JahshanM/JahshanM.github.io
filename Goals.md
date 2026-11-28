@@ -7,7 +7,7 @@ layout: post
 </div>
 
 ## Initiative taking and entrepreneurial skills
-<strong>Goal</strong><br>: Start up a design club
+<strong>Goal</strong>: Start up a design club
 <div style="display: flex; gap: 20px; align-items: flex-start; max-width: 900px; margin: 0 auto;">
   <div style="flex: 1; text-align: left;">
     <strong>Action Items</strong><br>
