@@ -42,9 +42,9 @@ layout: post
   </div>
   <div style="flex: 1; text-align: right;">
     <strong>Timeline</strong><br>
-    - January 2027<br>
-    - January 2027 - March 2027 <br>
-    - January 2027 - March 2027
+    January 2027<br>
+    January 2027 - March 2027 <br>
+    January 2027 - March 2027
   </div>
 </div>
 <br>
