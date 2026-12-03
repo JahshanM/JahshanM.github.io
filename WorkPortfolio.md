@@ -30,3 +30,6 @@ Job Description:
  - **Utilized soldering equipment** to add and remove components on boards to test and improve current boards
  - **Used power supplies, digital multi meters, and oscilloscopes** to test, diagnose and fix current and old circuit boards.
 
+### Designed:
+
+
