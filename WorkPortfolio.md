@@ -24,5 +24,9 @@ From: August 2026 <br>
 To: _Current_ <br>
 
 Job Description:
- - **Hardware Design & Validation:** Utilized Altium Designer to design and validate 
+ - **Utilized Altium Designer** to design and validate 2 and 4 layer printed circuit boards.
+ - **Leveraged Signal Integrity, and Power Analyzer** Altium extensions to ensure boards meet design requirements
+ - **Used SPICE software** (LTSpice, PSpice and QSpice) to calibrate regulators and test subsystems to include in designed circuit boards.
+ - **Utilized soldering equipment** to add and remove components on boards to test and improve current boards
+ - **Used power supplies, digital multi meters, and oscilloscopes** to test, diagnose and fix current and old circuit boards.
 
