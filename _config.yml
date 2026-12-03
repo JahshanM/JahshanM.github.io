@@ -21,6 +21,7 @@ navigation:                     # accepts {file, title, url, icon, sidebaricon}
   - {file: "AboutMe.md", title: "About Me"}
   - {file: "Projects.md", title: "Projects"}
   - {file: "Goals.md", title: "SMART Goals"}
+  - {file: "WorkPortfolio.md", title: "Work Portfolio"}
 
 external:                       # accepts {file, title, url, icon, sidebaricon}
   - {title: "Github", icon: github, url: "https://github.com/JahshanM"}
