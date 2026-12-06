@@ -33,22 +33,28 @@ I chose this goal because I feel like I can improve my leadership skills. By mak
 
 ## Agility and Adaptability Skills
 <strong>Goal</strong>: Expand knowledge in Embedded Systems<br>
-I currently specialize in PCB design, by learning about embedded programming, I can do complete hardware bring up. Learning embedded programming also gives me more option when debugging boards I design, and can open doors in automated testing in certain hardware positions.
+I currently specialize in PCB design, by learning about embedded programming, I can do complete hardware bring up. Learning embedded programming also gives me more option when debugging boards I design, and can open doors in automated testing in certain hardware positions. To further expand my knowledge, I hope to learn embedded programming by designing, and hopefully later improving on, a drone
 
 <div style="display: flex; gap: 20px; align-items: flex-start; max-width: 1200px; margin: 0 auto;">
   <div style="flex: 2; text-align: left;">
     <strong>Action Items</strong><br>
     - Learn embedded C fundamentals, including pointers, memory management, and bitwise operations<br>
     - Practice debugging embedded systems using tools such as an oscilloscope, logic analyzer, and debugger<br>
-    - Create a project that requires programming an STM32 micro controller<br>
-    - Leverage knowledge in at least 1 design team project
+    - Design PCB for drone, mountable on 3D model chassis<br>
+    - Have drone upwards
+    - Have drone remain stable in air for 3 seconds
+    - Make drone controllable with wired controller
+    - Make drone controllable with wireless controller
   </div>
   <div style="flex: 1; text-align: right;">
     <strong>Timeline</strong><br>
     January 2027<br><br>
     January 2027<br><br>
     January 2027 - March 2027 <br>
-    January 2027 - March 2027
+    January 2027 - March 2027 <br>
+    March 2027 - April 2027<br>
+    April 2027 - May 2027 <br>
+    May 2027 - June 2027
   </div>
 </div>
 <br>
