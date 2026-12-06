@@ -32,7 +32,7 @@ Job Description:
 
 ### Designed:
 
-**Science Module**
+****Science Module****
 <div align="center">
    <img src="/Pictures/SciBalls.png" style="width: 500px; flex-shrink: 0;">
 </div>
@@ -51,7 +51,7 @@ Job Description:
 - Power fail safes: using TVS diodes, fuses and output capacitors to smooth output
 - Layer stack management of 4 layer boards
 
-**_Tilted_ Hall Effect Module**
+****_Tilted_ Hall Effect Module****
 
 <div align="center">
    <img src="/Pictures/Tilted.png" style="width: 500px; flex-shrink: 0;">
