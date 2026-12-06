@@ -31,3 +31,10 @@ My biggest inspiration to study STEM was the physicist Richard Feynman, I admire
 This quote represents curiosity and how it fuels learning. I think he adds exploring a subject deeply enough because being invested in a subject will make learning more like second nature as opposed to a chore, especially for topics you find intriguing. I’m emphasizing this because this is exactly how I became interested in engineering; by being curious.
 <br>
 I'm currently interested in opportunities in hardware testing, hardware development, and electronic design, particularly roles that will allow me to expand my technical knowledge, tackle challenging engineering problems, and contribute to the development of reliable electronic systems.
+
+## Why Me Video
+
+
+<div align="center">
+   <img src="/Pictures/IAskedMyselfWhyMe.mp4" style="width: 500px; flex-shrink: 0;">
+</div>
