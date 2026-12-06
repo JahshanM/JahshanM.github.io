@@ -32,4 +32,24 @@ Job Description:
 
 ### Designed:
 
+**Science Module**
+<div align="center">
+   <img src="/Pictures/SciBalls.png" style="width: 500px; flex-shrink: 0;">
+</div>
+<br>
 
+- Collects data from multiple sensors, measuring chemical data from soil<br>
+- Controls 7 Servos to move soil and mix with various chemicals<br>
+- Controlled using STM32<br>
+- Communicates with rover and with external environment using multiple communication protocols: (CAN, UART, DFU, RS485) <br>
+- Has chassis mount to remain secure to rover
+
+**_Tilted_ Hall Effect Module**
+
+<div align="center">
+   <img src="/Pictures/Tilted.png" style="width: 500px; flex-shrink: 0;">
+</div>
+
+- Can be easily modified to accomodate two different communication protocols for ease of use (SPI or PWM)<br>
+- Utilizes hall effect sensor to measure rover arm rotation<br>
+- Mounts onto chassis to remain next to rover stepper motor<br>
