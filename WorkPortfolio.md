@@ -9,14 +9,16 @@ Company: Hitachi Rail <br>
 From: September 2026 <br>
 To: December 2026 <br>
 
-Job Description: <br>
+**Job Description:** <br>
  - **Life Cycle Cost (LCC) & Bid Support:** Assisted in preparing Work Package estimates and traceable cost models for Long-Term Service Support (LTSS) and warranty proposals, aligning spare provisioning and repair strategies with client specifications. <br>
  - **System Life Cycle & Sustainability Analysis:** Conducted component status analyses and sustainability assessments across hardware modules and functional chains to evaluate long-term system availability and flag potential redesign requirements. <br>
  - **Obsolescence & Component Risk Management:** Monitored critical electronic components, hardware, and commercial off-the-shelf (COTS) software across CBTC and interlocking rail systems, identifying obsolescence risks and issuing technical bulletins to mitigate supply chain disruptions. <br>
-Lessons Learned: <br>
+ 
+**Lessons Learned:** <br>
+- **Project Lifecycle:** Understanding the project lifecycle allowed me to better grasp my place in the projects I was placed in and researched <br>
+- **Warranty Management:** By keeping track of obsolete components and system BOMs, I can better upkeep client's warranty contracts with our team <br>
 
-
-# Extra Curriculars
+# Extra Curricula
 
 ## Lead PCB Designer
 Company: York University Robotics Society <br>
