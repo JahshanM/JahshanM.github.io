@@ -34,9 +34,12 @@ Job Description:
  - **Utilized soldering equipment** to add and remove components on boards to test and improve current boards
  - **Used power supplies, digital multi meters, and oscilloscopes** to test, diagnose and fix current and old circuit boards.
 
+---
+
 ### Designed:
 
-** Science Module**
+**Science Module**
+Tags: Problem Analysis, Investigation, Design
 <div align="center">
    <img src="/Pictures/SciBalls.png" style="width: 500px; flex-shrink: 0;">
 </div>
@@ -55,7 +58,8 @@ Job Description:
 - Power fail safes: using TVS diodes, fuses and output capacitors to smooth output
 - Layer stack management of 4 layer boards
 
-****_Tilted_ Hall Effect Module****
+**_Tilted_ Hall Effect Module**
+Tags: Use of Engineering Tools, Design
 
 <div align="center">
    <img src="/Pictures/Tilted.png" style="width: 500px; flex-shrink: 0;">
