@@ -41,7 +41,7 @@ Job Description:
 **Science Module**
 Tags: Problem Analysis, Investigation, Design
 <div align="center">
-   <img src="/Pictures/SciBalls.png" style="width: 500px; flex-shrink: 0;">
+   <img src="/Pictures/SciBalls3D.png" style="width: 500px; flex-shrink: 0;">
 </div>
 
 **Functionality**
