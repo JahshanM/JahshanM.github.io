@@ -44,7 +44,7 @@ Job Description:
 - Communicates with rover and with external environment using multiple communication protocols: (CAN, UART, DFU, RS485) <br>
 - Has chassis mount to remain secure to rover
 
-**Role
+**Learned**
 - Use power analysis and signal integrity analysis in Altium
 - Test switching regulator stability using oscilloscopes and digital multimeters
 - SPICE simulation software (LTSpice, PSpice for TI, QSpice)
