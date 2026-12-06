@@ -49,6 +49,7 @@ Job Description:
 - Test switching regulator stability using oscilloscopes and digital multimeters
 - SPICE simulation software (LTSpice, PSpice for TI, QSpice)
 - Power fail safes: using TVS diodes, fuses and output capacitors to smooth output
+- Layer stack management of 4 layer boards
 
 **_Tilted_ Hall Effect Module**
 
@@ -62,5 +63,8 @@ Job Description:
 - Mounts onto chassis to remain next to rover stepper motor<br>
 
 **Learned**
-- Routing standards practices
+- Routing standards & practices
 - Communication protocols
+- Multi-layer routing
+- Layer stack management of 2 layer boards
+- Signal integrity best practices
