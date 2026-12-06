@@ -1,4 +1,4 @@
----
+ ---
 title: Work Portfolio
 layout: post
 ---
@@ -32,7 +32,7 @@ Job Description:
 
 ### Designed:
 
-****Science Module****
+** Science Module**
 <div align="center">
    <img src="/Pictures/SciBalls.png" style="width: 500px; flex-shrink: 0;">
 </div>
@@ -44,7 +44,7 @@ Job Description:
 - Communicates with rover and with external environment using multiple communication protocols: (CAN, UART, DFU, RS485) <br>
 - Has chassis mount to remain secure to rover
 
-**Learned**
+**Role
 - Use power analysis and signal integrity analysis in Altium
 - Test switching regulator stability using oscilloscopes and digital multimeters
 - SPICE simulation software (LTSpice, PSpice for TI, QSpice)
@@ -58,7 +58,7 @@ Job Description:
 </div>
 
 **Functionality**
-- Can be easily modified to accomodate two different communication protocols for ease of use (SPI or PWM)<br>
+- Can be easily modified to accommodate two different communication protocols for ease of use (SPI or PWM)<br>
 - Utilizes hall effect sensor to measure rover arm rotation<br>
 - Mounts onto chassis to remain next to rover stepper motor<br>
 
