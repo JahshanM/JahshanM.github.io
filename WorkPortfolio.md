@@ -1,4 +1,4 @@
- ---
+---
 title: Work Portfolio
 layout: post
 ---
@@ -18,6 +18,8 @@ To: December 2026 <br>
 - **Project Lifecycle:** Understanding the project lifecycle allowed me to better grasp my place in the projects I was placed in and researched <br>
 - **Warranty Management:** By keeping track of obsolete components and system BOMs, I can better upkeep client's warranty contracts with our team <br>
 
+---
+ 
 # Extra Curricula
 
 ## Lead PCB Designer
