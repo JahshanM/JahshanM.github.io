@@ -36,13 +36,19 @@ Job Description:
 <div align="center">
    <img src="/Pictures/SciBalls.png" style="width: 500px; flex-shrink: 0;">
 </div>
-<br>
 
+**Functionality**
 - Collects data from multiple sensors, measuring chemical data from soil<br>
 - Controls 7 Servos to move soil and mix with various chemicals<br>
 - Controlled using STM32<br>
 - Communicates with rover and with external environment using multiple communication protocols: (CAN, UART, DFU, RS485) <br>
 - Has chassis mount to remain secure to rover
+
+**Learned**
+- Use power analysis and signal integrity analysis in Altium
+- Test switching regulator stability using oscilloscopes and digital multimeters
+- SPICE simulation software (LTSpice, PSpice for TI, QSpice)
+- Power fail safes: using TVS diodes, fuses and output capacitors to smooth output
 
 **_Tilted_ Hall Effect Module**
 
@@ -50,6 +56,11 @@ Job Description:
    <img src="/Pictures/Tilted.png" style="width: 500px; flex-shrink: 0;">
 </div>
 
+**Functionality**
 - Can be easily modified to accomodate two different communication protocols for ease of use (SPI or PWM)<br>
 - Utilizes hall effect sensor to measure rover arm rotation<br>
 - Mounts onto chassis to remain next to rover stepper motor<br>
+
+**Learned**
+- Routing standards practices
+- Communication protocols
