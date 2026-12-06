@@ -35,6 +35,9 @@ I'm currently interested in opportunities in hardware testing, hardware developm
 ## Why Me Video
 
 
-<div align="center">
-   <img src="/Pictures/IAskedMyselfWhyMe.mp4" style="width: 500px; flex-shrink: 0;">
+<div style="text-align: center; margin: 16px 0;">
+  <video controls width="560" style="max-width: 100%;">
+    <source src="/Pictures/IAskedMyselfWhyMe.mp4" type="video/mp4">
+    Your browser does not support the video tag.
+  </video>
 </div>
