@@ -24,16 +24,15 @@ layout: post
   </div>
   <div style="text-align: right;">
     <img src="/Pictures/BPV2Battle.jpg" style="width: 500px; flex-shrink: 0;">
-    <br>
 </div>
 
-<br>
+### Areas for Improvement
 
-## Areas for Improvement  
+<div style="max-width: 800px; margin: 0 auto; text-align: left;"> 
  - **Reaction Time:** The code was optimized for a 9600 baud rate, but there are faster refresh rates, we can do this by choosing a different microcontroller, as Arduino Nanos can't handle higher baud rates. <br>
  - **Strength:** Our bot was already stronger than most bots, but we still lost some head first battles. I noticed some bots had tighter tolerances where their motors fit, others added tape around where their motors were inserted to reduce motor wiggle. Furthermore, we can place our batteries in series to make our motors stronger, we can do this because our search algorithm is already better than most and accounts for slight overshoots. We also have extra batteries at the top of our bot to increase our weight, barely under the weight limit, however, a lower centre of mass gives us much better traction.<br>
  - **Style:** All things considered, our bot design is lacking in style... Adding flashing LEDs, stickers, or a piezo buzzer could strike fear into our opponents.<br>
-
+</div>
  
 
 
