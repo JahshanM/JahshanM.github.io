@@ -29,7 +29,7 @@ layout: post
 ## Areas for Improvement
 
 - **Reaction Time:** The code was optimized for a 9600 baud rate, but there are faster refresh rates, we can do this by choosing a different microcontroller, as Arduino Nanos can't handle higher baud rates.
-- **Strength:** Our bot was already stronger than most bots, but we still lost some head first battles. I noticed some bots had tighter tolerances where their motors fit, others added tape around where their motors were inserted to reduce motor wiggle. Furthermore, we can place our batteries in series to make our motors stronger, we can do this because our search algorithm is already better than most and accounts for slight overshoots.
+- **Strength:** Our bot was already stronger than most bots, but we still lost some head first battles. I noticed some bots had tighter tolerances where their motors fit, others added tape around where their motors were inserted to reduce motor wiggle. Furthermore, we can place our batteries in series to make our motors stronger, we can do this because our search algorithm is already better than most and accounts for slight overshoots. We also have extra batteries at the top of our bot to increase our weight, barely under the weight limit, however, a lower centre of mass gives us much better traction.
 - **Style:** All things considered, our bot design is lacking in style... Adding flashing LEDs, stickers, or a piezo buzzer could strike fear into our opponents.
 
 
