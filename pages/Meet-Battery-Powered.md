@@ -8,9 +8,10 @@ layout: post
 <div style="display: flex; gap: 20px; justify-content: center; max-width: 800px; margin: 0 auto; align-items: flex-start;">
   <div style="text-align: center;">
     <br><br><br><br><br><br><br><br> April 2025, Battery Powered placed 1st at the Ontario Sumobot Competition at U of T.
-  </div>
-  <img src="/Pictures/BPV1Greatness.jpg" style="width: 500px; flex-shrink: 0;">
+  <div style="text-align: center;">
+    <img src="/Pictures/BPV1Greatness.jpg" style="width: 500px; flex-shrink: 0;">
 </div>
+
 
 
 ## Battery Powered V2
@@ -24,6 +25,7 @@ layout: post
   </div>
   <div style="text-align: right;">
     <img src="/Pictures/BPV2Battle.jpg" style="width: 500px; flex-shrink: 0;">
+</div>
 </div>
 
 ### Areas for Improvement
