@@ -46,7 +46,7 @@ Job Description:
 
 ### Designed:
 
-**Science Module**
+**Science Module**<br>
 Tags: Problem Analysis, Investigation, Design
 <div align="center">
    <img src="/Pictures/SciBalls3D.png" style="width: 500px; flex-shrink: 0;">
@@ -66,7 +66,7 @@ Tags: Problem Analysis, Investigation, Design
 - Power fail safes: using TVS diodes, fuses and output capacitors to smooth output
 - Layer stack management of 4 layer boards
 
-**_Tilted_ Hall Effect Module**
+**_Tilted_ Hall Effect Module**<br>
 Tags: Use of Engineering Tools, Design
 
 <div align="center">
