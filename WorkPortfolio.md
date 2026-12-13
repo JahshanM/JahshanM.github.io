@@ -57,7 +57,10 @@ Tags: Problem Analysis, Investigation, Design
 - Controls 7 Servos to move soil and mix with various chemicals<br>
 - Controlled using STM32<br>
 - Communicates with rover and with external environment using multiple communication protocols: (CAN, UART, DFU, RS485) <br>
-- Has chassis mount to remain secure to rover
+- Has chassis mount to remain secure to rover<br>
+
+**Reflection**<br>
+*Sciballs*, our rover science module board was the second main-line board I worked on for YURS, but was significantly larger than *Tilted*. Alongside dealing with multiple communication protocols and multiple sensors, power analysis was a massive portion of the board. Where *Tilted* took power directly from another board, *Sciballs* took power from the battery, and had to be adjusted to accommodate all it's components, furthermore, it also has to handle several high current servos. Additionally, *Sciballs* is four layers, as opposed to the usual two layers, adding additional complexities in terms of chosen materials, nets of each layer and signal integrity. There were multiple issues with the first design: our first and primary issue was the regulators not being their required voltages. The other issue was that I included a split plane on L2, from a signal integrity standpoint, this is risky as we run some delicate lines on L1, including USB-DFU. These things were fixed in the redesign.
 
 **Learned**
 - Use power analysis and signal integrity analysis in Altium
@@ -78,8 +81,10 @@ Tags: Use of Engineering Tools, Design
 - Utilizes hall effect sensor to measure rover arm rotation<br>
 - Mounts onto chassis to remain next to rover stepper motor<br>
 
+**Reflection**<br>
+*Tilted* was the first PCB I helped design for YURS. Initially, I was tasked with creating the schematic, I was told that it was supposed to support both SPI and PWM depending on what components were soldered on. With some research, I created said configuration, as well as a datasheet explaining how to solder the board to each configuration, and how to test the board using a multimeter. After that, I was tasked with routing the PCB, which took a lot longer than expected. I was unfamiliar with routing best practices, and as such, it was very disorganized. Another member ultimately ended up routing it for me in a much cleaner way. After this experience, I decided to get more practice before designing my next board.
+
 **Learned**
-- Routing standards & practices
 - Communication protocols
 - Multi-layer routing
 - Layer stack management of 2 layer boards
