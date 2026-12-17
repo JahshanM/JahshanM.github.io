@@ -24,7 +24,7 @@ layout: post
     <img src="/Pictures/Headphones2D.png" style="width: 500px; flex-shrink: 0;">
   </div>
   <div style="text-align: right;">
-    <img src="/Pictures/Headphones3D.png" style="width: 500px; flex-shrink: 0;">
+    <img src="/Pictures/Headphones3D.png" style="width: 550px; flex-shrink: 0;">
   </div>
 </div>
 
