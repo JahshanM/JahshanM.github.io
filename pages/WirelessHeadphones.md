@@ -18,10 +18,16 @@ layout: post
 <br>
 
 ## PCB
-<div align="center">
-   <img src="/Pictures/Headphones3D.png" style="width: 500px; flex-shrink: 0;">
+
+<div style="display: flex; gap: 20px; justify-content: center; max-width: 800px; margin: 0 auto; align-items: flex-start;">
+  <div style="text-align: left;">
+    <img src="/Pictures/Headphones2D.png" style="width: 500px; flex-shrink: 0;">
+  </div>
+  <div style="text-align: right;">
+    <img src="/Pictures/Headphones3D.png" style="width: 500px; flex-shrink: 0;">
+  </div>
 </div>
-<br>
+
 
 ### PCB Goal:
  - PCB Designed in Altium Designer
