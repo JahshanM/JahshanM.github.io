@@ -19,7 +19,7 @@ layout: post
 
 ## PCB
 <div align="center">
-   <img src="/Pictures/PCB.jpg" style="width: 500px; flex-shrink: 0;">
+   <img src="/Pictures/headphones3D.png" style="width: 500px; flex-shrink: 0;">
 </div>
 <br>
 
